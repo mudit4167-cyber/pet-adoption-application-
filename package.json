@@ -1,0 +1,12 @@
+{
+  "name": "pawhaven",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PawHaven — graphical online pet adoption platform (static SPA, no dependencies)",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "dev": "node dev-server.js 8080"
+  },
+  "keywords": ["pet-adoption", "shelter", "spa", "vanilla-js"],
+  "license": "MIT"
+}

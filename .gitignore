@@ -1,0 +1,11 @@
+# editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# tooling (no build step required for this project)
+node_modules/
+npm-debug.log*
+yarn-error.log*
